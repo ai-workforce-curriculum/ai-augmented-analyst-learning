@@ -49,7 +49,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 - **Before this role:** this is the entry point of the ladder.
 - **Alongside it (same level):** [AI-Assisted Software Engineer](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning)
-- **After this role:** [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning)
+- **After this role:** [AI Workflow Specialist](https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning)
 
 ## Scenario: One model upgrade, six orgs
 
